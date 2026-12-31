@@ -2619,3 +2619,4 @@
 [2026-12-31 01:49:25] OK - gust=4 speed=2 level=ok (fcst max 5)
 [2026-12-31 08:36:57] OK - gust=2 speed=0 level=ok (fcst max 5)
 [2026-12-31 16:44:47] OK - gust=7 speed=2 level=ok (fcst max 13)
+[2026-12-31 22:33:22] Alert inviati: ['sudden', 'forecast'] | gust=19
