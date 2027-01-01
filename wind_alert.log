@@ -2622,3 +2622,4 @@
 [2026-12-31 22:33:22] Alert inviati: ['sudden', 'forecast'] | gust=19
 [2027-01-01 03:08:12] Alert inviati: ['level_up', 'sudden'] | gust=25
 [2027-01-01 10:43:00] Alert inviati: ['recovery'] | gust=8
+[2027-01-01 18:44:47] OK - gust=18 speed=8 level=ok (fcst max 18)
