@@ -1,13 +1,8 @@
 {
-  "last_level": "ok",
-  "last_gust": 18.7,
-  "last_check": "2026-12-31 22:33:22",
+  "last_level": "warning",
+  "last_gust": 24.8,
+  "last_check": "2027-01-01 03:08:12",
   "history": [
-    {
-      "ts": "2026-12-28 21:21",
-      "gust": 8.6,
-      "speed": 5.9
-    },
     {
       "ts": "2026-12-29 04:06",
       "gust": 8.6,
@@ -62,6 +57,11 @@
       "ts": "2026-12-31 22:33",
       "gust": 18.7,
       "speed": 8.2
+    },
+    {
+      "ts": "2027-01-01 03:08",
+      "gust": 24.8,
+      "speed": 15.9
     }
   ],
   "storm_forecast_warned": false,
